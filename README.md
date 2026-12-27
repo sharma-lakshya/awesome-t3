@@ -14,6 +14,7 @@ Links and project descriptions checked December 27, 2026.
 - [Customize the interface](#customize-the-interface)
 - [Integrate tools](#integrate-tools)
 - [Community](#community)
+- [Credits and thanks](#credits-and-thanks)
 - [Contributing](#contributing)
 
 ## Learn
@@ -76,6 +77,10 @@ Custom frontends and CSS themes can depend on the T3 Code version they target.
 - [GitHub discussions](https://github.com/pingdotgg/t3code/discussions) — questions and ideas.
 - [Discord](https://discord.gg/jn4EGJjrvv) — community chat.
 - [r/t3code](https://www.reddit.com/r/t3code/) — community discussion and examples.
+
+## Credits and thanks
+
+The tutorials, tools, and projects featured here come from generous people in the T3 Code community. I put this list together so their work is easy to find in one place. A big thank-you to everyone who took the time to create and share it.
 
 ## Contributing
 

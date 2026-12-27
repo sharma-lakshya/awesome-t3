@@ -1,7 +1,5 @@
 # Awesome T3 Code
 
-A curated list of community resources for [T3 Code](https://t3.codes).
-
 For the basics, see the official [install guide](https://t3.codes/docs/install), [user guide](https://t3.codes/docs), and [releases](https://github.com/pingdotgg/t3code/releases).
 
 Links and project descriptions checked December 27, 2026.
